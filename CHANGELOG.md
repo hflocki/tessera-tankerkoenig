@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+- The editor draws the tile from the chosen sensor: the first station and its diesel price, instead of a
+  placeholder.
+
 ## 1.1.7
 - A picture for the Plugins page.
 

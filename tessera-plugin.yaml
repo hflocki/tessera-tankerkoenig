@@ -3,7 +3,7 @@
 # you choose. No internet service of its own: the integration already asks Tankerkönig. Every field is explained in
 # docs/MANIFEST.md of tessera-plugins.
 id: tankerkoenig
-version: 1.1.7
+version: 1.2.0
 # 0.9: Tone::GOOD and one-line labels; a tile of an entity with has_attributes needs 0.5.
 api: "0.9"
 icon: car
@@ -37,7 +37,13 @@ tiles:
     domains: [sensor]
     has_attributes: [station_names]
     attributes: [station_names, station_places, station_open, e5, e10, diesel]
+    # The first station of the sensor and its diesel price, so the editor can draw the tile from the real sensor.
+    fields:
+      first_station: { path: "station_names[0]", as: text }
+      first_diesel: { path: "diesel[0]", as: number }
     example: tile_example
+    # How the editor draws the tile (it cannot run the C++): the sensor's first station and its diesel price.
+    preview: { title: "{first_station}", value: "Diesel {first_diesel} €" }
     options:
       - { id: diesel, kind: toggle, default: true, label: fuel_diesel, hint: fuel_hint }
       - { id: e10, kind: toggle, default: true, label: fuel_e10 }

@@ -35,6 +35,9 @@ of a cent small, as the price boards at the road write it.
    inspector (only sensors with these lists are offered).
 5. Choose the fuels, the sorting and the rest. The tile follows at once.
 
+In the editor the tile shows the first station of your sensor and its diesel price. The full tile, with every
+station, fuel and option, is drawn by the screen itself.
+
 To change the stations later, edit the list in the template sensor and reload it (**Developer tools**, **YAML**,
 **Template entities**): no new build of the screen.
 
